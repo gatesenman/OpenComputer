@@ -12,7 +12,7 @@ This public repository is a fork of OpenComputer. The existing README in the def
 
 ## Screenshots
 
-This repository does not yet include real product screenshots, and no official UI capture was available when this document was written. This section is a placeholder so screenshots can be added when they exist. Please do not treat icons, badges, or generated mockups as product screenshots.
+This fork keeps the upstream README intact and does not stand up the full synthesis/evaluation stack (E2B sandboxes, etc.), so real desktop UI screenshots are not available here yet. The `docs/` folder ships the project site pages (`index.html` / `demo.html`) and official SVG marks; Release `v4.0` includes a desktop package, but product shots still need a runnable capture pass. Do not treat icons, badges, or generated mockups as product screenshots.
 
 ## Features
 
