@@ -1,6 +1,8 @@
 > **说明 / Note.** 本仓库是 [OpenComputer](https://github.com/gatesenman/OpenComputer) 的公开副本（fork）。以下为上游 README，未改其结构与内容。安全报告请遵循本仓库的 [SECURITY.md](SECURITY.md)。
 >
 > This public repository is a fork of OpenComputer. The README below is the upstream document and is kept as-is. Please report vulnerabilities via [SECURITY.md](SECURITY.md).
+>
+> Fork overview (additive, does not replace this upstream README): [English](README.en.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Русский](README.ru.md)
 
 <h1 align="center">
   <picture>
